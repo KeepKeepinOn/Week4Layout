@@ -1,0 +1,44 @@
+.container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  
+}
+
+
+/* trying to get my pics to fit in container, I feel like there's an easier way, but i remain confounded */
+.item1 {
+    width: 10%;
+    height: 5%;
+}
+
+.item2 {
+    width: 200px;
+    height: 100px;
+}
+
+.item3 {
+    width: 200px;
+    height: 100px;
+}
+ 
+.sidebar {
+    height: 100%;
+    width: 200px;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background-color: rgb(29, 72, 72);
+    overflow-x: hidden;
+}
+.container {margin-left: 200px;
+}
+h1 {
+    text-align: center;
+    color: red;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.sidebar_nav {
+    color: darkgoldenrod;
+    font-weight: bold;
+}
